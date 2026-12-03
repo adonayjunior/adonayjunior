@@ -1,6 +1,6 @@
 # Adonay Junior
 
-**Senior Solutions Architect · Technical Product Owner** — Ports, logistics and mission-critical digital products
+**Senior Solutions Architect · Tech Lead** — Ports, logistics and mission-critical digital products
 
 > I turn complex operations into products people can trust — connecting discovery, architecture and measurable outcomes.
 
