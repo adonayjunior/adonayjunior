@@ -10,7 +10,7 @@ For more than 10 years, I have worked where software meets real operations: gate
 - **Architecture:** Clean Architecture, DDD, TDD, event-driven systems, APIs and cloud-native delivery on Azure
 - **Domain:** port terminals, logistics, freight, billing and operational integrations
 - **Languages:** Portuguese, English and Spanish
-- **Education:** MBA in Digital Business & AI, USP/Esalq (completed 2026), with a focus on applying analytics, ML and NLP to logistics
+- **Education:** MBA in Digital Business & AI, USP/Esalq, with a focus on applying analytics, ML and NLP to logistics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adonayjunior-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adonayjunior/)
 [![Email](https://img.shields.io/badge/Email-aspjr%40adonay.net.br-EA4335?style=flat-square)](mailto:aspjr@adonay.net.br)
